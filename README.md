@@ -2,6 +2,8 @@
 
 A complete walkthrough: two VirtualBox VMs → a working k3s cluster → three apps running on it. Follow this top to bottom even if you've never touched Kubernetes before, nothing here assumes a cluster already exists.
 
+Full blog post here: https://dasabhijeet.substack.com/p/i-didnt-understand-kubernetes-until
+
 ## What You End Up With
 - 1 control plane VM (`k3s-cp`) — runs no app pods, admin-only
 - 1 worker VM (`k3s-worker`) — runs every app pod
